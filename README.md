@@ -15,6 +15,9 @@ AltStore / SideStore / LiveContainer / Feather 可用的软件源（source）收
 | AltGallery | 精选 GitHub 开源 iOS 应用，127 个应用，有中文说明，更新活跃 | `https://raw.githubusercontent.com/bebound/AltGallery/master/all-apps.json` |
 | AltGallery（代理版） | 同上，下载走 gh-proxy 镜像，国内连不上 GitHub 时用这个 | `https://raw.githubusercontent.com/bebound/AltGallery/master/all-apps-proxy.json` |
 | Kevin's GitHub Sideload Source | 51 个可侧载应用，IPA 直链上游 GitHub Release，不打包不篡改，每 6 小时自动更新 | `https://kb01111.github.io/Sideload-Sources/source.json` |
+| SideStore Community Store | SideStore 社区维护的综合源，23 个应用，以模拟器和工具为主 | `https://community-apps.sidestore.io/sidecommunity.json` |
+| AltStore 官方源 | AltStore 官方源，Delta 等官方应用 | `https://apps.altstore.io/` |
+| SideStore 官方源 | SideStore 官方源 | `https://apps.sidestore.io/` |
 
 ## 单应用 / 专题源
 
@@ -23,6 +26,13 @@ AltStore / SideStore / LiveContainer / Feather 可用的软件源（source）收
 | Provenance | 多平台复古游戏模拟器官方源 | `https://provenance-emu.com/apps.json` |
 | DolphiniOS | GameCube / Wii 模拟器官方源 | `https://altstore.oatmealdome.me/` |
 | iSH | iOS 上的 Linux shell 官方源 | `https://ish.app/altstore.json` |
+| UTM | iOS 虚拟机（跑 Windows/Linux/Android）官方源 | `https://alt.getutm.app` |
+| PojavLauncher | iOS 上跑 Minecraft Java 版 | `https://alt.crystall1ne.dev` |
+| Feather | 设备端 IPA 签名安装工具官方源 | `https://github.com/khcrysalis/Feather/raw/main/app-repo.json` |
+| RetroArch | Libretro 官方多平台模拟器前端 | `https://buildbot.libretro.com/stable/altstore.json` |
+| ARMSX2 | PS2 模拟器（PCSX2 分支）官方源 | `https://ios.armsx2.net/apps.json` |
+| Burrito's AltStore Repo | 模拟器与工具合集（UTM、Provenance、iNDS 等） | `https://burritosoftware.github.io/altstore/channels/burritosource.json` |
+| PokeMMO | 宝可梦 MMO 官方源 | `https://pokemmo.eu/altstore/` |
 
 ## 上游仓库
 
