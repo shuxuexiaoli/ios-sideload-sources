@@ -35,6 +35,7 @@ AltStore / SideStore / LiveContainer / Feather 可用的软件源（source）收
 | ARMSX2 | PS2 模拟器（PCSX2 分支）官方源 | `https://ios.armsx2.net/apps.json` |
 | Burrito's AltStore Repo | 模拟器与工具合集（UTM、Provenance、iNDS 等） | `https://burritosoftware.github.io/altstore/channels/burritosource.json` |
 | PokeMMO | 宝可梦 MMO 官方源 | `https://pokemmo.eu/altstore/` |
+| Stremio（非官方源，100★） | 免费流媒体应用 Stremio 的 AltStore 格式源，IPA 指向官方 dl.strem.io CDN；官方源是加密清单格式多数签名工具解析不了，这个是标准 JSON 版 | `https://raw.githubusercontent.com/gorlev/stremio-altstore/main/stremio-ios.json` |
 
 ## 上游仓库
 
