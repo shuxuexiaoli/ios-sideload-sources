@@ -18,6 +18,8 @@ AltStore / SideStore / LiveContainer / Feather 可用的软件源（source）收
 | SideStore Community Store | SideStore 社区维护的综合源，23 个应用，以模拟器和工具为主 | `https://community-apps.sidestore.io/sidecommunity.json` |
 | AltStore 官方源 | AltStore 官方源，Delta 等官方应用 | `https://apps.altstore.io/` |
 | SideStore 官方源 | SideStore 官方源 | `https://apps.sidestore.io/` |
+| Laincat 工具箱 | 中文维护者自用源，83 个应用，自动跟随上游 GitHub Release 更新 | `https://github.com/laincat/AltStore/releases/download/latest/apps.json` |
+| Laincat 工具箱（CNB 镜像） | 同上，国内镜像，GitHub 连不上时用这个 | `https://cnb.cool/laincat/AltStore/-/git/raw/main/apps.json` |
 
 ## 单应用 / 专题源
 
@@ -36,8 +38,14 @@ AltStore / SideStore / LiveContainer / Feather 可用的软件源（source）收
 
 ## 上游仓库
 
-- AltGallery：https://github.com/bebound/AltGallery （浏览站：https://altgallery.fromkk.com）
+- AltGallery（584★）：https://github.com/bebound/AltGallery （浏览站：https://altgallery.fromkk.com）
 - Kevin's GitHub Sideload Source：https://github.com/KB01111/Sideload-Sources （浏览站：https://kb01111.github.io/Sideload-Sources/）
+- Laincat 工具箱：https://github.com/laincat/AltStore
+
+## 源目录（找更多源时看）
+
+- awesome-altstore（198★）：https://github.com/victordedomenico/awesome-altstore — AltStore 源的精选清单
+- CaseyCZ iOS Hub（21★）：https://caseycz.github.io/iOS-Hub/ — 在线目录，源状态每 6 小时检查一次
 
 ## 说明
 
