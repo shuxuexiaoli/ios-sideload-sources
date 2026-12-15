@@ -36,6 +36,7 @@ AltStore / SideStore / LiveContainer / Feather 可用的软件源（source）收
 | Burrito's AltStore Repo | 模拟器与工具合集（UTM、Provenance、iNDS 等） | `https://burritosoftware.github.io/altstore/channels/burritosource.json` |
 | PokeMMO | 宝可梦 MMO 官方源 | `https://pokemmo.eu/altstore/` |
 | Stremio（非官方源，100★） | 免费流媒体应用 Stremio 的 AltStore 格式源，IPA 指向官方 dl.strem.io CDN；官方源是加密清单格式多数签名工具解析不了，这个是标准 JSON 版 | `https://raw.githubusercontent.com/gorlev/stremio-altstore/main/stremio-ios.json` |
+| Recon Bolt Revived | 开源 Valorant iOS 伴侣应用（战绩、MMR/RR、每日商店与夜市提醒、准星、12 个桌面组件） | `https://raw.githubusercontent.com/TMaume/Recon-Bolt-Revived/main/source.json` |
 
 ## 上游仓库
 
